@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/dm-mono": "^5.3.1",
+    "@fontsource/exo-2": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0",
+    "ws": "^8.23.4"
+  },
+  "name": "dustshift",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node crew.cjs",
+    "test": "node test.mjs",
+    "test:crew": "node test-crew.mjs"
+  },
+  "description": "Dustshift • an original 3D Mars reclamation game with optional LAN play"
+}

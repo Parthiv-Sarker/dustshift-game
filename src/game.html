@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>Dustshift • Mars Reclamation</title>
+    <style>
+      /*style*/
+    </style>
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+    <div id="shade"></div>
+    <div id="menu">
+      <div class="utilities">
+        <button id="sound" aria-label="Toggle sound" title="Sound" data-icon="sound"></button
+        ><button
+          id="screen"
+          title="Fullscreen"
+          aria-label="Toggle fullscreen"
+          data-icon="screen"
+        ></button>
+      </div>
+      <div class="cover">
+        <div class="brand">
+          <svg viewBox="0 0 60 42" fill="none">
+            <circle cx="30" cy="21" r="19" fill="currentColor" />
+            <path fill="#28171a" d="M9 29l41-20 5 7L5 37z" />
+            <path d="M3 34L57 8" stroke="currentColor" stroke-width="3.5" /></svg
+          >MARS RECLAMATION
+        </div>
+        <h1>DUST<span>SHIFT</span></h1>
+        <nav>
+          <button class="primary" id="launch">
+            <span data-icon="play"></span><b>Start expedition</b><i></i>
+          </button>
+          <button id="creative" data-icon="box">Creative mode</button>
+          <button id="crew" data-icon="users">Co-op</button>
+          <button id="help" data-icon="book">Field manual</button>
+          <button id="options" data-icon="settings">Settings</button>
+        </nav>
+      </div>
+      <footer>
+        <span><em></em> SYSTEM ONLINE</span
+        ><span class="location" data-icon="pin"
+          >JEZERO CRATER &nbsp; / &nbsp; 18.38° N &nbsp; 77.58° E</span
+        >
+      </footer>
+    </div>
+    <div id="hud" hidden>
+      <div class="cluster">
+        <div class="toprow">
+          <button id="pause" data-icon="menu" aria-label="Pause"></button
+          ><button id="showmap" data-icon="map"><span id="sector"></span></button
+          ><strong class="credits"><span data-icon="cash"></span><span id="credits"></span></strong>
+        </div>
+        <div class="objective">
+          <label id="taskLabel"></label>
+          <div id="task"></div>
+          <div class="rail"><i id="taskBar"></i></div>
+        </div>
+      </div>
+      <div class="right">
+        <button id="shop" data-icon="wrench">Workshop <kbd>U</kbd></button
+        ><button id="build" data-icon="hammer">Build <kbd>B</kbd></button>
+      </div>
+      <div id="heading"></div>
+      <div id="markers"></div>
+      <div id="reticle"></div>
+      <div id="alerts"></div>
+      <div id="prompt"></div>
+      <div class="storage">
+        <div class="mini"><span id="tool"></span><span id="mass"></span></div>
+        <div class="rail"><i id="tank"></i></div>
+        <div id="extra"></div>
+      </div>
+      <div id="bindings"></div>
+      <div id="mobile">
+        <div id="stick"><i></i></div>
+        <button id="sweep" data-icon="wind" aria-label="Sweep"></button
+        ><button id="use" data-icon="cash" aria-label="Sell"></button
+        ><button id="ping" data-icon="scan" aria-label="Scan"></button
+        ><button id="vehicle" data-icon="car" aria-label="Rover"></button
+        ><button id="leap" data-icon="jump" aria-label="Jump"></button>
+      </div>
+    </div>
+    <div id="modal" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+    <div id="fatal" hidden>
+      Dustshift needs WebGL 2. Enable hardware acceleration and reopen the game in Chrome or Safari.
+    </div>
+    <script>
+      /*script*/
+    </script>
+    <!--legal-->
+  </body>
+</html>
