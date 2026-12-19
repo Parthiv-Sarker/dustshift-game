@@ -1,4 +1,5 @@
 node_modules/
+dist/
 crew-save.json
 crew-save.json.tmp
 .DS_Store
